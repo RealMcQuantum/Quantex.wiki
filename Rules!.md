@@ -77,7 +77,7 @@ We want to keep our content "safe-for-work", but do not wish to restrict music s
 * **NO** imagery that can be seen as offensive (Nazi Swastikas, Satanic Crap, etc.)
 
 ### Exceptions
-There may be exceptions to the rule, usually if the imagery has some *artistic* meaning and has been approved by myself or a moderator. (However, if you're playing a loop of the Zelda theme to a Brazzers video or have an upbeat EDM song that has Nazi imagery for no reason, you will be **BANNED**)
+There may be exceptions to these rules, usually if the imagery has some *artistic* meaning and has been approved by myself or a moderator. (e.x. if you're playing a loop of the Zelda theme to a Brazzers video or have an upbeat EDM song that has Nazi imagery for no reason, you will be **BANNED**)
 
 ## Chat
 We want the chat to be a place for mild conversations and casual discussions! Please, **DO NOT** get into arguments involving...
