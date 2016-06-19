@@ -48,6 +48,7 @@ These are tracks we do not prefer, and **will** be skipped. (I may seldom accept
 * Reggae
 * Crappy Minecraft Parodies
 * And of course... anything that isn't music! (Go listen to your sports podcast in your grandpa's 1972 Ford Thunderbird)
+
 **Unlisted**
 
 Seeing as though I probably missed many genres, here's what to do! If the genre isn't listed here, then ask me or a moderator for approval. If none are available, assume the track to be "Inappropriate". This means **DO NOT PLAY IT**!
