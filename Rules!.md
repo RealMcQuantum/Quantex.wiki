@@ -54,9 +54,10 @@ These are tracks we do not prefer, and **will** be skipped. (I may seldom accept
 Seeing as though I probably missed many genres, here's what to do! If the genre isn't listed here, then ask me or a moderator for approval. If none are available, assume the track to be "Inappropriate". This means **DO NOT PLAY IT**!
 
 **Curse Words**
+
 If a song contains a curse word, it may not necessarily against the rules. However, we're against music with...
 * **Excessive** cursing (like, if the lyrics are practically nothing but curse words)
-* Racial Slurs (I could make an exception, but I'd rather not have this sort of argument in the chat)
+* Racial Slurs (I could make exceptions, but I'd rather not have this sort of argument in the chat)
 
 ## Quality
 
